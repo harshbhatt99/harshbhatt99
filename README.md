@@ -15,7 +15,7 @@ I enjoy connecting with professionals from the same space, exchanging ideas, and
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshbhatt9)
 [![YouTube Channel](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLL01qS1icxY7ICVabdpydi6KA4cVHj6Uz)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/harshbhatt.tech?igsh=MWZyeGpwcm90OHJvZg%3D%3D&utm_source=qr )
+
 ![Profile views](https://komarev.com/ghpvc/?username=harshbhatt99)
 
 **Languages & Tools**
@@ -36,6 +36,9 @@ I enjoy connecting with professionals from the same space, exchanging ideas, and
 
 </p>
 <!--
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/harshbhatt.tech?igsh=MWZyeGpwcm90OHJvZg%3D%3D&utm_source=qr )
+
 Uncomment this section when the Python or other language % increases
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshbhatt99&layout=compact" alt="Top Languages" width="100%" />
