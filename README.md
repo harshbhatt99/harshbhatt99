@@ -40,19 +40,22 @@ Uncomment this section when the Python or other language % increases
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshbhatt99&layout=compact" alt="Top Languages" width="100%" />
 </p>
--->
+
 
 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=harshbhatt99&count_private=true&show_icons=true" alt="GitHub Activity" width="100%" />
 </p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshbhatt99" alt="GitHub Streak" width="100%" />
-</p>
+
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=harshbhatt99" alt="Trophies" width="100%" />
 </p>
+-->
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshbhatt99" alt="GitHub Streak" width="100%" />
+</p>
+
 
 
 
